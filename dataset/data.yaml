@@ -1,0 +1,37 @@
+# dataset/data.yaml
+# YOLOv8 Dataset Configuration
+# After downloading from Roboflow, place this file in dataset/
+
+path: ../dataset          # root dataset directory
+train: images/train       # train images (relative to 'path')
+val:   images/valid       # validation images
+test:  images/test        # test images
+
+# Number of classes
+nc: 7
+
+# Class names — must match Roboflow annotation labels exactly
+names:
+  0: car
+  1: motorcycle
+  2: bicycle
+  3: auto
+  4: truck
+  5: tanker
+  6: heavy_bike
+
+# Roboflow export instructions:
+# 1. Go to roboflow.com → your project
+# 2. Versions → Export → YOLOv8 format
+# 3. Download ZIP and extract into dataset/
+# 4. The folder structure should be:
+#    dataset/
+#      images/
+#        train/   (*.jpg)
+#        valid/   (*.jpg)
+#        test/    (*.jpg)
+#      labels/
+#        train/   (*.txt)
+#        valid/   (*.txt)
+#        test/    (*.txt)
+#      data.yaml

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Dataset (too large for git - use Roboflow)
+dataset/raw_images/
+dataset/images/
+dataset/labels/
+
+# Trained models (too large - use Git LFS or releases)
+models/traffic_v1/weights/
+*.pt
+!models/.gitkeep
+
+# Outputs
+outputs/*.mp4
+outputs/*.avi
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Temporary files
+*.tmp
+*.temp
+tmp_*
