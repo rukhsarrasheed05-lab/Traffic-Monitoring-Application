@@ -89,3 +89,6 @@ streamlit run streamlit_app/app.py
 - **UI**: Streamlit
 - **Data**: openpyxl, pandas
 - **Scraping**: requests, BeautifulSoup, icrawler
+
+- DEPLOY LINK
+- https://rukhsarrasheed05-lab-traffic-monitoring-application-app-tzaqhs.streamlit.app/
