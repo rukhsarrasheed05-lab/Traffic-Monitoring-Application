@@ -92,3 +92,6 @@ streamlit run streamlit_app/app.py
 
 - DEPLOY LINK
 - https://rukhsarrasheed05-lab-traffic-monitoring-application-app-tzaqhs.streamlit.app/
+
+SELECT MODEL PATH
+yolov8m.pt
